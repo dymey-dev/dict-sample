@@ -1,0 +1,22 @@
+{
+  "name": "dict",
+  "version": "1.0.0",
+  "description": "A modern Electron dictionary application",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "cross-env NODE_ENV=development electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "electron",
+    "dictionary",
+    "desktop-app"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.1.1"
+  },
+  "dependencies": {}
+}
